@@ -259,3 +259,23 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// Jupyter notebook icon (custom; Font Awesome has none).
+// Drawn as a CSS mask so it takes the surrounding text color, like the Font Awesome icons.
+
+.icon-jupyter {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  background-color: currentColor;
+  $icon-jupyter-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9.8C4.5 3.8 19.5 3.8 21 9.8C17.5 7.6 6.5 7.6 3 9.8Z'/%3E%3Cpath d='M3 14.2C4.5 20.2 19.5 20.2 21 14.2C17.5 16.4 6.5 16.4 3 14.2Z'/%3E%3Ccircle cx='19.8' cy='2.6' r='2.1'/%3E%3Ccircle cx='4.2' cy='21.4' r='1.7'/%3E%3Ccircle cx='3.9' cy='3.2' r='1.1'/%3E%3C/svg%3E");
+  -webkit-mask-image: $icon-jupyter-svg;
+  mask-image: $icon-jupyter-svg;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
