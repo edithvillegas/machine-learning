@@ -73,7 +73,6 @@ sections:
 
       - name: Carlos Enmanuel Soto Lopez
         speaker: Carlos Soto
-        calendar: false
         affiliation: OGS
         profiles:
           - title: OGS page
@@ -171,7 +170,6 @@ sections:
             url: https://www.youtube.com/live/AfF-MabBugk?si=wTioMvk03rJ6KkSm
 
       - name: Elena Villalobos
-        calendar: false
         affiliation: Tecnológico de Monterrey
         profiles:
           - title: Tec de Monterrey
@@ -189,7 +187,6 @@ sections:
             url: https://github.com/LDataLab/emergency-incident-ml
 
       - name: Edgar Carrera
-        calendar: false
         affiliation: Universidad San Francisco de Quito
         profiles:
           - title: Google Scholar
@@ -214,7 +211,6 @@ sections:
   - title: Seminarios avanzados
     people:
       - name: Eleonora Bergamin
-        calendar: false
         affiliation: SISSA
         profiles:
           - title: SISSA
@@ -231,7 +227,6 @@ sections:
             url: https://colab.research.google.com/github/edithvillegas/machine-learning/blob/main/_pages/BBP_transition.ipynb
 
       - name: Arshed Nabeel
-        calendar: false
         affiliation: Indian Institute of Science
         profiles:
           - title: Sitio web
