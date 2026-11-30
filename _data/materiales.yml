@@ -1,0 +1,247 @@
+# Content of the Materiales page (_pages/materiales.md) and of the course details shown on the
+# Programa page when you click an event in the calendar. Edit it here and both pages update together.
+#
+# Each person has:
+#   name:        name shown on the Materiales page
+#   speaker:     (optional) name used in the Google Calendar event titles, in parentheses at the end,
+#                e.g. "Redes Neuronales (Edith Villegas)". Leave it out if it is the same as `name`.
+#                Accents and capital letters don't matter.
+#   calendar:    (optional) write `calendar: false` to NOT show these details in the calendar.
+#   affiliation: institution, shown in italics
+#   profiles:    small icon links next to the affiliation (title, icon, url)
+#   course:      course or talk title, in bold
+#   description: one or more paragraphs; Markdown works (_italics_, **bold**, [links](url))
+#   links:       materials: label, icon and url. A url starting with "/" is a file on this site
+#                (e.g. /assets/html/...).
+#
+# Icons: fa-solid fa-person-chalkboard (slides), fa-brands fa-github, fa-brands fa-youtube,
+#        icon-jupyter (notebooks), fa-solid fa-globe (web page), fa-brands fa-linkedin,
+#        ai ai-google-scholar (Google Scholar).
+
+sections:
+  - title: Cursos
+    people:
+      - name: Edith Natalia Villegas Garcia
+        speaker: Edith Villegas
+        affiliation: ICTP
+        profiles:
+          - title: Sitio web
+            icon: fa-solid fa-globe
+            url: https://edithvillegas.github.io/
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=QPDv7y0AAAAJ
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/edithvillegas/
+        course: Introducción al Machine Learning y Redes Neuronales
+        description: |
+          Introducción a la inteligencia artificial y al aprendizaje automático, Linux y la terminal, teoría de redes neuronales, redes convolucionales y autocodificadores, transformers y modelos de lenguaje, prácticas con PyTorch y HuggingFace.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://edithvillegas.github.io/introduccion-ml-redes-neuronales/
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/edithvillegas/introduccion-ml-redes-neuronales
+          - label: Videos
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/playlist?list=PLUyGr4yhre-M&si=7HiAtkvR_Biv8IpM
+
+      - name: Daniela Pinto Veizaga
+        speaker: Daniela Pinto
+        affiliation: New York University
+        profiles:
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/danielapintoveizaga/
+        course: Introducción a Python, visualización, clasificación y agentes
+        description: |
+          El curso parte de los fundamentos de Python y pandas para cargar, explorar y limpiar datos.
+          Después aborda cómo visualizar datos de forma honesta y cómo construir y evaluar modelos de clasificación, desde la regresión logística hasta Random Forest y SVM.
+          Termina con una introducción a los agentes basados en LLM: herramientas, memoria, RAG, planificación y sistemas multiagente.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://dapivei.github.io/escuela-machine-learning-honduras-2026/#/1
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/dapivei/escuela-machine-learning-honduras-2026
+          - label: Videos
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/playlist?list=PLGvWc3tgIPfg&si=q8Xl4Iii45avuvlJ
+
+      - name: Carlos Enmanuel Soto Lopez
+        speaker: Carlos Soto
+        calendar: false
+        affiliation: OGS
+        profiles:
+          - title: OGS page
+            icon: fa-solid fa-globe
+            url: https://www.ogs.it/en/users/carlos-enmanuel-soto-lopez
+        course: PCA, regresion y metodos de minimización iterativos
+        description: |
+          Introducción de métodos supervisados y no supervisados: Principal Component Analysis, regresion lineal, multilineal y logística, y métodos iterativos de minimización.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://carlossoto362.github.io/pwf_honduras_slides/main.html
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/carlossoto362/pwf_honduras_slides
+
+      - name: Alex Rodríguez
+        affiliation: Universidad de Trieste
+        profiles:
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=zUOi5sQAAAAJ&hl
+        course: Aprendizaje no supervisado
+        description: |
+          Curso de aprendizaje automático no supervisado. Cubre técnicas de reducción de dimensionalidad y algoritmos de agrupamiento (clustering), desde los más sencillos hasta métodos avanzados.
+        links:
+          - label: "Presentación 1: reducción de dimensionalidad"
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/html/dimred_map_notebook_es.html
+          - label: Videos
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/playlist?list=PLKsXuArmgcSM&si=vPFrtLvMoX74zA1N
+
+      - name: Javier Aguilar
+        affiliation: ICTP
+        profiles:
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=lk7BtHYAAAAJ&hl
+        course: Probabilidad y estadística
+        description: |
+          Curso de probabilidad y pensamiento estadístico. Condensa en unas pocas clases las ideas centrales de un curso de maestría en probabilidad, estadística y procesos estocásticos, con el objetivo de mostrar cómo se usan estas herramientas para abordar problemas de investigación.
+          Incluye las diapositivas de las clases teóricas y resúmenes y ejercicios (con soluciones) para las sesiones prácticas.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://raw.githubusercontent.com/jvrglr/Probability_Machine_Learning_Honduras/main/Slides/Slides_JA_Probabilidad_Honduras.pdf
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/jvrglr/Probability_Machine_Learning_Honduras/tree/main
+          - label: Videos
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/playlist?list=PLYuIqxajrJk0&si=Va3KGSizUWw5Uipt
+
+  - title: Talleres
+    people:
+      - name: Juan Calderón
+        affiliation: Universidad Nacional Autónoma de Honduras
+        profiles:
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/jjcalderonsan/
+        course: Imágenes médicas con Python
+        description: |
+          Incluye una guía visual en PDF para leer previamente y un cuaderno con imágenes, código explicado paso a paso y ejercicios. Exploraremos cortes del cerebro, contraste, histogramas, curvas de nivel, filtros y bordes. Está pensado para comenzar desde cero.
+        links:
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/FisikMedik/taller-imagenes-medicas-python
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/2QErpduT0pE?si=7QAckpEEHbsFrpbc
+
+      - name: Benjamín Rodríguez
+        affiliation: Instituto Nacional de Estadística de Guatemala
+        profiles:
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=y9v9kEwAAAAJ&hl
+        course: Datos demográficos
+        description: |
+          Aplicación de PCA y K-means en estudios demográficos y socioeconómicos en los municipios de Guatemala.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://benjaroagui.github.io/pwf_ml/slides.html#/title-slide
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/benjaroagui/pwf_ml
+          - label: Notebook
+            icon: icon-jupyter
+            url: https://colab.research.google.com/drive/1jfP1LbwRMt7ddaAhOzZpIydTJHwYPmgW?usp=sharing
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/AfF-MabBugk?si=wTioMvk03rJ6KkSm
+
+      - name: Elena Villalobos
+        calendar: false
+        affiliation: Tecnológico de Monterrey
+        profiles:
+          - title: Tec de Monterrey
+            icon: fa-solid fa-globe
+            url: https://egobiernoytp.tec.mx/es/sobre-egob/facultad-investigadores/perfil-asociados/elena-villalobos-nolasco
+        course: Machine Learning para políticas públicas
+        description: |
+          Análisis de los incidentes de emergencia reportados en la Ciudad de México y preparación de los datos para modelos de machine learning, usando DuckDB, SQL y Python.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://ldatalab.github.io/emergency-incident-ml/
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/LDataLab/emergency-incident-ml
+
+      - name: Edgar Carrera
+        calendar: false
+        affiliation: Universidad San Francisco de Quito
+        profiles:
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=jkd_imwAAAAJ&hl
+        course: Ciencia de datos aplicada a física de partículas
+        description: |
+          Introducción a la física mínima necesaria, a los datos abiertos del experimento CMS (CMS Open Data) y a los jets y transformers.
+          En la sesión práctica se entrena un _Particle Transformer_ pequeño para clasificar jets de CMS en tres clases: H → bb̄, H → cc̄ y fondo QCD.
+          El notebook está en español y corre en Colab gratuito, sin instalación ni GPU. Es una adaptación de la lección creada por Jorge Muñoz y José Ochoa para el CMS Open Data Workshop 2026.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://raw.githubusercontent.com/Leopard-USFQ/pwf_mlworkshop_honduras2026/main/presentacion/PWF_ML_Honduras_2026_ECarrera_v3.pdf
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/Leopard-USFQ/pwf_mlworkshop_honduras2026
+          - label: Notebook
+            icon: icon-jupyter
+            url: https://colab.research.google.com/github/Leopard-USFQ/pwf_mlworkshop_honduras2026/blob/main/minipart_es.ipynb
+
+  - title: Seminarios avanzados
+    people:
+      - name: Eleonora Bergamin
+        calendar: false
+        affiliation: SISSA
+        profiles:
+          - title: SISSA
+            icon: fa-solid fa-globe
+            url: https://idman.web-services.sissa.it/personDetails/19647
+        course: The BBP transition
+        description: |
+          La transición de Baik–Ben Arous–Péché (BBP) es una transición de fase en la teoría de matrices aleatorias. Describe en qué momento una "señal" de bajo rango (_spike_) añadida a una matriz grande con ruido se vuelve lo suficientemente intensa como para que un valor propio atípico se separe del grueso del espectro (_bulk_) y su vector propio se alinee con la señal verdadera.
+
+          Jupyter notebook con ejercicios sobre la transición BBP. Slides se compartirán en Enero 2027.
+        links:
+          - label: Notebook
+            icon: icon-jupyter
+            url: https://colab.research.google.com/github/edithvillegas/machine-learning/blob/main/_pages/BBP_transition.ipynb
+
+      - name: Arshed Nabeel
+        calendar: false
+        affiliation: Indian Institute of Science
+        profiles:
+          - title: Sitio web
+            icon: fa-solid fa-globe
+            url: https://arshednabeel.github.io/
+        course: From Data to Dynamics – Discovering the Equations Behind Natural Systems
+        description: |
+          Many systems in nature, from migrating cells to fluctuating animal populations, change over time following specific but unknown rules. Can we "discover" these rules by just observing how the system behaves over time? My talk will be a gentle introduction to this question. We will start with basic ideas of dynamical systems and how equations describe change. We will then turn to the 'inverse problem' of starting with an observed time-series dataset and finding the equations that generated it. I will give an overview of recent progress that combines machine-learning approaches with physical insights to recover simple, interpretable models from data. Throughout the talk, I will draw on examples at the interface of physics and biology, such as cell migration, animal population dynamics, and collective movement.
+          No prior background in dynamical systems will be assumed.
+        links:
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/jrc1MHA6jzE?si=Tviz83n8sE75TQ4q

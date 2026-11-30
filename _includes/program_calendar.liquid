@@ -4,6 +4,8 @@
     {% include program_calendar.liquid start='2026-11-23' end='2026-12-04' %}
   Events are read from assets/json/program-events.json, which the "Update program calendar"
   GitHub workflow refreshes every hour from the public Google Calendar (no API key needed).
+  Clicking an event also shows its course description and links, taken from _data/materiales.yml
+  (the same file as the Materiales page; entries with `calendar: false` are left out).
 {% endcomment %}
 
 <div class="program-calendar-block">
@@ -13,9 +15,29 @@
     data-events="{{ '/assets/json/program-events.json' | relative_url }}"
     data-start="{{ include.start }}"
     data-end="{{ include.end }}"
+    data-baseurl="{{ site.baseurl }}"
   ></div>
   <div id="program-event-details" class="program-event-details card card-body mt-3" hidden></div>
 </div>
+
+{% comment %}
+  Course details for the event pop-up, as a JSON list built from _data/materiales.yml.
+  The description is converted from Markdown to HTML here, so it looks the same as on the Materiales page.
+{% endcomment %}
+<script id="program-details-data" type="application/json">
+  [
+  {%- assign separator = '' -%}
+  {%- for section in site.data.materiales.sections -%}
+    {%- for person in section.people -%}
+      {%- if person.calendar != false -%}
+        {{- separator -}}
+        {"speaker": {{ person.speaker | default: person.name | jsonify }}, "course": {{ person.course | jsonify }}, "description": {{ person.description | markdownify | jsonify }}, "links": {{ person.links | jsonify }}}
+        {%- assign separator = ',' -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  ]
+</script>
 
 <style>
   /* Day names at the top: plain text, not links */
@@ -35,6 +57,17 @@
   }
   #program-calendar .fc-toolbar-title {
     font-size: 1.15rem;
+  }
+  /* Close button (×) in the top-right corner of the event details box */
+  #program-event-details .close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    color: var(--global-text-color);
+    text-shadow: none;
+  }
+  #program-event-details h5 {
+    padding-right: 2rem;
   }
 </style>
 
