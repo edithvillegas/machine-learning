@@ -11,6 +11,8 @@ nav: true
 ### Edith Natalia Villegas Garcia
 
 _ICTP_ &nbsp;
+<a href="https://edithvillegas.github.io/" target="_blank" rel="noopener" title="Sitio web"><i class="fa-solid fa-globe"></i></a> &nbsp;
+<a href="https://scholar.google.com/citations?user=QPDv7y0AAAAJ" target="_blank" rel="noopener" title="Google Scholar"><i class="ai ai-google-scholar"></i></a> &nbsp;
 <a href="https://www.linkedin.com/in/edithvillegas/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
 
 **Introducción al Machine Learning y Redes Neuronales**
@@ -73,6 +75,8 @@ Incluye las diapositivas de las clases teóricas y resúmenes y ejercicios (con 
 <a href="https://github.com/jvrglr/Probability_Machine_Learning_Honduras/tree/main" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repositorio</a> &nbsp;·&nbsp;
 <a href="https://youtube.com/playlist?list=PLYuIqxajrJk0&si=Va3KGSizUWw5Uipt" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Videos</a>
 
+<hr class="section-divider">
+
 ## Talleres
 
 ### Juan Calderón
@@ -127,6 +131,8 @@ El notebook está en español y corre en Colab gratuito, sin instalación ni GPU
 <a href="https://raw.githubusercontent.com/Leopard-USFQ/pwf_mlworkshop_honduras2026/main/presentacion/PWF_ML_Honduras_2026_ECarrera_v3.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-person-chalkboard"></i> Diapositivas</a> &nbsp;·&nbsp;
 <a href="https://github.com/Leopard-USFQ/pwf_mlworkshop_honduras2026" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repositorio</a> &nbsp;·&nbsp;
 <a href="https://colab.research.google.com/github/Leopard-USFQ/pwf_mlworkshop_honduras2026/blob/main/minipart_es.ipynb" target="_blank" rel="noopener"><i class="icon-jupyter"></i> Notebook</a>
+
+<hr class="section-divider">
 
 ## Seminarios avanzados
 

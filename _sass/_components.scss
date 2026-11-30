@@ -279,3 +279,10 @@ ul.task-list input[type="checkbox"] {
   -webkit-mask-size: contain;
   mask-size: contain;
 }
+
+// Divider between the sections of a page (e.g. Cursos / Talleres / Seminarios on the materiales page)
+
+hr.section-divider {
+  border-top: 2px solid var(--global-theme-color);
+  margin: 2.5rem 0 1.5rem;
+}
