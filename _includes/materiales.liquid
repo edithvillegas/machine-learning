@@ -1,0 +1,50 @@
+{% comment %}
+  Materiales page: one entry per instructor, grouped in sections (Cursos, Talleres, ...).
+  Everything comes from _data/materiales.yml, which the Programa calendar also reads
+  (_includes/program_calendar.liquid), so both pages always show the same information.
+{% endcomment %}
+
+<div class="materiales">
+  {% for section in site.data.materiales.sections %}
+    {% unless forloop.first %}
+      <hr class="section-divider">
+    {% endunless %}
+    <h2 id="{{ section.title | slugify: 'latin' }}">{{ section.title }}</h2>
+
+    {% for person in section.people %}
+      <h3 id="{{ person.name | slugify: 'latin' }}">{{ person.name }}</h3>
+      <p>
+        <em>{{ person.affiliation }}</em>
+        {% for profile in person.profiles %}
+          &nbsp;
+          <a href="{{ profile.url | escape }}" target="_blank" rel="noopener" title="{{ profile.title | escape }}"
+            ><i class="{{ profile.icon }}"></i
+          ></a>
+        {% endfor %}
+      </p>
+
+      <p>
+        <strong>{{ person.course }}</strong>
+      </p>
+
+      {{ person.description | markdownify }}
+
+      {% if person.links %}
+        <p>
+          {% for link in person.links %}
+            {% assign first_char = link.url | slice: 0 %}
+            {% if first_char == '/' %}
+              {% assign link_url = link.url | relative_url %}
+            {% else %}
+              {% assign link_url = link.url | escape %}
+            {% endif %}
+            <a href="{{ link_url }}" target="_blank" rel="noopener"><i class="{{ link.icon }}"></i> {{ link.label }}</a>
+            {% unless forloop.last %}&nbsp;·&nbsp;{% endunless %}
+          {% endfor %}
+        </p>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+
+  <hr>
+</div>

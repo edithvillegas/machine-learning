@@ -7,6 +7,8 @@
 //
 // Settings come from data-* attributes on #program-calendar (see _includes/program_calendar.liquid).
 // Events are read from assets/json/program-events.json (updated hourly by a GitHub workflow).
+// Clicking an event shows its time and, if the speaker has an entry in _data/materiales.yml (the same
+// file as the Materiales page), the course description and links (embedded as JSON in #program-details-data).
 
 (function () {
   const NO_SPEAKER_COLOR = "#c2291c"; // red (TBD, welcome, career session, diplomas, ...)
@@ -63,7 +65,36 @@
   }
 
   function escapeHtml(text) {
-    return text.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    return String(text).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  }
+
+  // Course details from _data/materiales.yml, as a Map from speakerKey to entry.
+  function readCourseDetails() {
+    const el = document.getElementById("program-details-data");
+    if (!el) return new Map();
+    try {
+      const list = JSON.parse(el.textContent) || [];
+      return new Map(list.filter((d) => d && d.speaker).map((d) => [speakerKey(d.speaker), d]));
+    } catch (err) {
+      return new Map();
+    }
+  }
+
+  // Course title, description and links, laid out like an entry on the Materiales page.
+  function courseDetailsHtml(details, baseUrl) {
+    let html = "";
+    if (details.course) html += `<p class="mt-3 mb-1"><strong>${escapeHtml(details.course)}</strong></p>`;
+    // The description is HTML that Jekyll made from the Markdown in _data/materiales.yml (our own content).
+    if (details.description) html += `<div>${details.description}</div>`;
+    const links = (details.links || [])
+      .filter((l) => l && l.url && l.label)
+      .map((l) => {
+        const url = l.url.startsWith("/") ? baseUrl + l.url : l.url; // files on this site
+        const icon = l.icon ? `<i class="${escapeHtml(l.icon)}"></i> ` : "";
+        return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${icon}${escapeHtml(l.label)}</a>`;
+      });
+    if (links.length) html += `<p class="mb-0">${links.join(" &nbsp;·&nbsp; ")}</p>`;
+    return html;
   }
 
   // Events come from a file saved by the "Update program calendar" GitHub workflow
@@ -104,14 +135,26 @@
     return events;
   }
 
-  function showDetails(event) {
+  function showDetails(event, cfg) {
     const box = document.getElementById("program-event-details");
     if (!box) return;
-    const fmt = (d) => d.toLocaleString("es-HN", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC" });
+    const speaker = speakerOf(event.title);
+    const details = speaker ? cfg.courseDetails.get(speakerKey(speaker)) : null;
+    const fmt = (d) =>
+      d.toLocaleString("es-HN", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+        timeZone: "UTC",
+      });
     box.innerHTML =
-      `<button type="button" class="btn-close float-end" aria-label="Cerrar" onclick="this.parentElement.hidden=true"></button>` +
+      `<button type="button" class="close" aria-label="Cerrar" onclick="this.parentElement.hidden=true"><span aria-hidden="true">&times;</span></button>` +
       `<h5 style="color:${event.backgroundColor}">${escapeHtml(event.title)}</h5>` +
-      `<p class="mb-0">${fmt(event.start)}${event.end ? " – " + event.end.toISOString().slice(11, 16) : ""} (hora de Honduras)</p>`;
+      `<p class="mb-0">${fmt(event.start)}${event.end ? " – " + event.end.toISOString().slice(11, 16) : ""} (hora de Honduras)</p>` +
+      (details ? courseDetailsHtml(details, cfg.baseUrl) : "");
     box.hidden = false;
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
@@ -123,6 +166,8 @@
       eventsUrl: el.dataset.events,
       start: el.dataset.start, // YYYY-MM-DD, first day shown
       end: el.dataset.end, // YYYY-MM-DD, last day shown
+      baseUrl: el.dataset.baseurl || "", // site.baseurl, for links to files on this site
+      courseDetails: readCourseDetails(),
     };
     const status = document.getElementById("program-calendar-status");
 
@@ -159,7 +204,7 @@
       height: "auto",
       nowIndicator: false,
       events,
-      eventClick: (info) => showDetails(info.event),
+      eventClick: (info) => showDetails(info.event, cfg),
     });
     calendar.render();
   }
