@@ -99,9 +99,12 @@ sections:
         description: |
           Curso de aprendizaje automático no supervisado. Cubre técnicas de reducción de dimensionalidad y algoritmos de agrupamiento (clustering), desde los más sencillos hasta métodos avanzados.
         links:
-          - label: "Presentación 1: reducción de dimensionalidad"
+          - label: "1: Reducción dim."
             icon: fa-solid fa-person-chalkboard
             url: /assets/html/dimred_map_notebook_es.html
+          - label: "2: Clustering"
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/pdf/UL_clustering_1_kmeans.pdf
           - label: Videos
             icon: fa-brands fa-youtube
             url: https://youtube.com/playlist?list=PLKsXuArmgcSM&si=vPFrtLvMoX74zA1N
@@ -240,3 +243,9 @@ sections:
           - label: Video
             icon: fa-brands fa-youtube
             url: https://www.youtube.com/live/jrc1MHA6jzE?si=Tviz83n8sE75TQ4q
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: https://arshednabeel.github.io/resources/ictp-pwf-honduras-2026-slides.pdf
+          - label: Notas
+            icon: fa-solid fa-globe
+            url: https://arshednabeel.github.io/notes/ictp-pwf-honduras-data-driven-models.html
