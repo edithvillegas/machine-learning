@@ -130,6 +130,47 @@ sections:
             icon: fa-brands fa-youtube
             url: https://youtube.com/playlist?list=PLYuIqxajrJk0&si=Va3KGSizUWw5Uipt
 
+      - name: Joshua Raphael Lemus Castillo
+        speaker: Joshua Lemus
+        affiliation: Università degli studi di Modena e Reggio Emilia (UNIMORE)
+        profiles:
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/joshua-lemus-7102732a1/
+        course: Introducción a la neurociencia
+        description: |
+          Introducción a la neurociencia: qué son las neuronas y cómo funcionan, los principales tipos de datos neurofisiológicos y médicos (como ECG y resonancia magnética) y modelos sencillos para describirlos y analizarlos.
+        links:
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/Joshua-Lemus/PWF_Honduras_2026
+          - label: Video 1
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/3AbZxQt_mu4
+          - label: Video 2
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/V6SHaagRwo0
+
+      - name: Alvaro Carbonero & Ana Rivera
+        affiliation: Massachusetts Institute of Technology
+        profiles:
+          - title: Google Scholar (Alvaro Carbonero)
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=-dwecpcAAAAJ
+          - title: Google Scholar (Ana Rivera)
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=PgB1AJQAAAAJ
+        course: Redes neuronales de grafos
+        description: |
+          Las redes neuronales de grafos (GNN) aprenden directamente sobre datos con estructura de red, combinando la información de cada nodo con la de sus vecinos. El curso presenta sus fundamentos y aplicaciones en química, como la predicción de propiedades de moléculas, y en ingeniería eléctrica, como el análisis de redes de energía.
+        links:
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/akrivera98/escuela-machine-learning-honduras-2026
+          - label: Videos
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/playlist?list=PLfh6Q0aWDB6M&si=dt-kBAnNk4jhzOm4
+
   - title: Talleres
     people:
       - name: Juan Calderón
