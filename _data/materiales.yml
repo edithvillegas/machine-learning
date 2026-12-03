@@ -240,22 +240,6 @@ sections:
             icon: fa-brands fa-youtube
             url: https://www.youtube.com/live/BdEsfC93WpE?si=EFXQ1-9dpN90wUHd
 
-      - name: Arhan Vora
-        speaker: Vora Arhan Jesal
-        affiliation: Institut des Sciences de l'Évolution de Montpellier, Université de Montpellier
-        course: Estimación de parámetros de EDOs como un problema de optimización (en inglés)
-        description: |
-          A partir de un modelo de ecuaciones diferenciales ordinarias para el crecimiento de _E. coli_ bajo estrés por ampicilina, el taller plantea la estimación de sus parámetros como un problema de optimización.
-          Se generan datos sintéticos con ruido, se elige una función de costo adecuada para ruido proporcional a la señal y se implementa un protocolo de ajuste.
-          **El ejercicio está en Julia** (notebook de Pluto); el archivo .zip incluye el plan de la clase, con enlaces para aprender Julia y alternativas en Python.
-        links:
-          - label: Diapositivas
-            icon: fa-solid fa-person-chalkboard
-            url: /assets/pdf/vora_parameter_estimation.pdf
-          - label: Ejercicio en Julia (.zip)
-            icon: fa-solid fa-file-zipper
-            url: /assets/zip/vora_ejercicio_julia.zip
-
   - title: Seminarios avanzados
     people:
       - name: Eleonora Bergamin
@@ -328,3 +312,19 @@ sections:
           - label: Video
             icon: fa-brands fa-youtube
             url: https://youtube.com/live/NybjhvXgbfs
+
+      - name: Arhan Vora
+        speaker: Vora Arhan Jesal
+        affiliation: Institut des Sciences de l'Évolution de Montpellier, Université de Montpellier
+        course: Estimación de parámetros de EDOs como un problema de optimización (en inglés)
+        description: |
+          A partir de un modelo de ecuaciones diferenciales ordinarias para el crecimiento de _E. coli_ bajo estrés por ampicilina, el taller plantea la estimación de sus parámetros como un problema de optimización.
+          Se generan datos sintéticos con ruido, se elige una función de costo adecuada para ruido proporcional a la señal y se implementa un protocolo de ajuste.
+          **El ejercicio está en Julia** (notebook de Pluto); el archivo .zip incluye el plan de la clase, con enlaces para aprender Julia y alternativas en Python.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/pdf/vora_parameter_estimation.pdf
+          - label: Ejercicio en Julia (.zip)
+            icon: fa-solid fa-file-zipper
+            url: /assets/zip/vora_ejercicio_julia.zip
