@@ -188,6 +188,12 @@ sections:
           - label: Repositorio
             icon: fa-brands fa-github
             url: https://github.com/LDataLab/emergency-incident-ml
+          - label: "Video 1"
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/live/Vqgwc1m2wE8
+          - label: "Video 2"
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/live/gFpAREBrD2A
 
       - name: Edgar Carrera
         affiliation: Universidad San Francisco de Quito
@@ -258,7 +264,7 @@ sections:
           - title: SISSA
             icon: fa-solid fa-globe
             url: https://idman.web-services.sissa.it/personDetails/19647
-        course: La transición BBP
+        course: La transición BBP (en inglés)
         description: |
           La transición de Baik–Ben Arous–Péché (BBP) es una transición de fase en la teoría de matrices aleatorias. Describe en qué momento una "señal" de bajo rango (_spike_) añadida a una matriz grande con ruido se vuelve lo suficientemente intensa como para que un valor propio atípico se separe del grueso del espectro (_bulk_) y su vector propio se alinee con la señal verdadera.
 
