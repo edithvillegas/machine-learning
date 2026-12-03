@@ -237,7 +237,7 @@ sections:
       - name: Arhan Vora
         speaker: Vora Arhan Jesal
         affiliation: Institut des Sciences de l'Évolution de Montpellier, Université de Montpellier
-        course: Estimación de parámetros de EDOs como un problema de optimización
+        course: Estimación de parámetros de EDOs como un problema de optimización (en inglés)
         description: |
           A partir de un modelo de ecuaciones diferenciales ordinarias para el crecimiento de _E. coli_ bajo estrés por ampicilina, el taller plantea la estimación de sus parámetros como un problema de optimización.
           Se generan datos sintéticos con ruido, se elige una función de costo adecuada para ruido proporcional a la señal y se implementa un protocolo de ajuste.
@@ -274,10 +274,10 @@ sections:
           - title: Sitio web
             icon: fa-solid fa-globe
             url: https://arshednabeel.github.io/
-        course: From Data to Dynamics – Discovering the Equations Behind Natural Systems
+        course: "De los datos a la dinámica: descubriendo las ecuaciones detrás de los sistemas naturales (en inglés)"
         description: |
-          Many systems in nature, from migrating cells to fluctuating animal populations, change over time following specific but unknown rules. Can we "discover" these rules by just observing how the system behaves over time? My talk will be a gentle introduction to this question. We will start with basic ideas of dynamical systems and how equations describe change. We will then turn to the 'inverse problem' of starting with an observed time-series dataset and finding the equations that generated it. I will give an overview of recent progress that combines machine-learning approaches with physical insights to recover simple, interpretable models from data. Throughout the talk, I will draw on examples at the interface of physics and biology, such as cell migration, animal population dynamics, and collective movement.
-          No prior background in dynamical systems will be assumed.
+          Muchos sistemas en la naturaleza, desde células que migran hasta poblaciones de animales que fluctúan, cambian con el tiempo siguiendo reglas específicas pero desconocidas. ¿Podemos "descubrir" esas reglas solo observando cómo se comporta el sistema a lo largo del tiempo? Esta charla es una introducción amable a esa pregunta. Empezamos con las ideas básicas de los sistemas dinámicos y de cómo las ecuaciones describen el cambio. Después pasamos al "problema inverso": partir de una serie temporal observada y encontrar las ecuaciones que la generaron. Se presenta un panorama de los avances recientes que combinan el machine learning con la intuición física para recuperar modelos simples e interpretables a partir de datos, con ejemplos en la frontera entre la física y la biología, como la migración celular, la dinámica de poblaciones animales y el movimiento colectivo.
+          No se requieren conocimientos previos de sistemas dinámicos.
         links:
           - label: Video
             icon: fa-brands fa-youtube
@@ -314,7 +314,7 @@ sections:
           - title: Sitio web
             icon: fa-solid fa-globe
             url: https://areasciencepark-rit.gitlab.io/lade/alessio.ansuini/
-        course: Dimensión intrínseca y geometría de las representaciones en redes neuronales
+        course: Dimensión intrínseca y geometría de las representaciones en redes neuronales (en inglés)
         description: |
           Aunque las redes neuronales trabajan en espacios de miles de dimensiones, los datos que procesan suelen vivir en variedades de muy pocas dimensiones.
           La charla presenta la dimensión intrínseca como herramienta para estudiar la geometría de las representaciones internas de una red, cómo cambia capa por capa y qué nos dice sobre lo que la red aprende.
