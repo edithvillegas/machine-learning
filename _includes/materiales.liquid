@@ -9,7 +9,7 @@
     {% unless forloop.first %}
       <hr class="section-divider">
     {% endunless %}
-    <h2 id="{{ section.title | slugify: 'latin' }}">{{ section.title }}</h2>
+    <h2 id="{{ section.title | slugify: 'latin' }}"><strong>{{ section.title }}</strong></h2>
 
     {% for person in section.people %}
       <h3 id="{{ person.name | slugify: 'latin' }}">{{ person.name }}</h3>

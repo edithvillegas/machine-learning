@@ -235,6 +235,7 @@ sections:
             url: https://www.youtube.com/live/BdEsfC93WpE?si=EFXQ1-9dpN90wUHd
 
       - name: Arhan Vora
+        speaker: Vora Arhan Jesal
         affiliation: Institut des Sciences de l'Évolution de Montpellier, Université de Montpellier
         course: Estimación de parámetros de EDOs como un problema de optimización
         description: |
@@ -289,7 +290,6 @@ sections:
             url: https://arshednabeel.github.io/notes/ictp-pwf-honduras-data-driven-models.html
 
       - name: Irene Rubia-Rodríguez
-        speaker: Irene Rubia
         affiliation: Technical University of Denmark
         profiles:
           - title: Google Scholar
@@ -306,3 +306,19 @@ sections:
           - label: Video
             icon: fa-brands fa-youtube
             url: https://www.youtube.com/live/ii-moINzVVU?si=XE1AEPqr_2bMyzn3
+
+      - name: Alessio Ansuini
+        speaker: Alesio Ansuini
+        affiliation: Universidad de Trieste
+        profiles:
+          - title: Sitio web
+            icon: fa-solid fa-globe
+            url: https://areasciencepark-rit.gitlab.io/lade/alessio.ansuini/
+        course: Dimensión intrínseca y geometría de las representaciones en redes neuronales
+        description: |
+          Aunque las redes neuronales trabajan en espacios de miles de dimensiones, los datos que procesan suelen vivir en variedades de muy pocas dimensiones.
+          La charla presenta la dimensión intrínseca como herramienta para estudiar la geometría de las representaciones internas de una red, cómo cambia capa por capa y qué nos dice sobre lo que la red aprende.
+        links:
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://youtube.com/live/NybjhvXgbfs
