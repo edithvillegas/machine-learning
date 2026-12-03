@@ -211,6 +211,44 @@ sections:
             icon: icon-jupyter
             url: https://colab.research.google.com/github/Leopard-USFQ/pwf_mlworkshop_honduras2026/blob/main/minipart_es.ipynb
 
+      - name: Manuel Vásquez Ibarra
+        speaker: Manuel Vasquez
+        affiliation: Instituto Gulbenkian de Medicina Molecular
+        profiles:
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/manuvasquez1/
+        course: Usando Machine Learning para cuantificar la dinámica de cromosomas en levaduras
+        description: |
+          ¿Cuánto le cuesta a una célula tener un cromosoma de más? Usando levaduras con una proteína fluorescente y citometría de flujo, el taller muestra cómo medir célula por célula el número de copias de un gen.
+          En la práctica se entrena una red neuronal que distingue células con una o dos copias, se evalúa con la matriz de confusión y la curva ROC, y se usa para analizar una muestra misteriosa.
+          El archivo .zip contiene el notebook (en Python) y los datos del citómetro (.fcs).
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/pdf/vasquez_ml_cromosomas.pdf
+          - label: Notebook y datos (.zip)
+            icon: fa-solid fa-file-zipper
+            url: /assets/zip/vasquez_clasificador_copias.zip
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/BdEsfC93WpE?si=EFXQ1-9dpN90wUHd
+
+      - name: Arhan Vora
+        affiliation: Institut des Sciences de l'Évolution de Montpellier, Université de Montpellier
+        course: Estimación de parámetros de EDOs como un problema de optimización
+        description: |
+          A partir de un modelo de ecuaciones diferenciales ordinarias para el crecimiento de _E. coli_ bajo estrés por ampicilina, el taller plantea la estimación de sus parámetros como un problema de optimización.
+          Se generan datos sintéticos con ruido, se elige una función de costo adecuada para ruido proporcional a la señal y se implementa un protocolo de ajuste.
+          **El ejercicio está en Julia** (notebook de Pluto); el archivo .zip incluye el plan de la clase, con enlaces para aprender Julia y alternativas en Python.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/pdf/vora_parameter_estimation.pdf
+          - label: Ejercicio en Julia (.zip)
+            icon: fa-solid fa-file-zipper
+            url: /assets/zip/vora_ejercicio_julia.zip
+
   - title: Seminarios avanzados
     people:
       - name: Eleonora Bergamin
@@ -249,3 +287,22 @@ sections:
           - label: Notas
             icon: fa-solid fa-globe
             url: https://arshednabeel.github.io/notes/ictp-pwf-honduras-data-driven-models.html
+
+      - name: Irene Rubia-Rodríguez
+        speaker: Irene Rubia
+        affiliation: Technical University of Denmark
+        profiles:
+          - title: Google Scholar
+            icon: ai ai-google-scholar
+            url: https://scholar.google.com/citations?user=xMGziJ8AAAAJ&hl
+        course: "Languages of life: LLMs en biociencias"
+        description: |
+          Así como el lenguaje humano tiene letras, palabras y significado, las moléculas de la vida pueden leerse como secuencias: nucleótidos, aminoácidos, moléculas pequeñas y glicanos.
+          La charla presenta los modelos de lenguaje aplicados a proteínas, ADN, ARN y glicanos (ESM, AlphaFold, DNABERT, SweetBERT, entre otros) y explica sus ingredientes clave: tokenización, embeddings y atención en arquitecturas tipo BERT.
+        links:
+          - label: Diapositivas
+            icon: fa-solid fa-person-chalkboard
+            url: /assets/pdf/rubia_llms_biociencias.pdf
+          - label: Video
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/ii-moINzVVU?si=XE1AEPqr_2bMyzn3
