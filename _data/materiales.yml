@@ -130,27 +130,6 @@ sections:
             icon: fa-brands fa-youtube
             url: https://youtube.com/playlist?list=PLYuIqxajrJk0&si=Va3KGSizUWw5Uipt
 
-      - name: Joshua Raphael Lemus Castillo
-        speaker: Joshua Lemus
-        affiliation: Università degli studi di Modena e Reggio Emilia (UNIMORE)
-        profiles:
-          - title: LinkedIn
-            icon: fa-brands fa-linkedin
-            url: https://www.linkedin.com/in/joshua-lemus-7102732a1/
-        course: Introducción a la neurociencia
-        description: |
-          Introducción a la neurociencia: qué son las neuronas y cómo funcionan, los principales tipos de datos neurofisiológicos y médicos (como ECG y resonancia magnética) y modelos sencillos para describirlos y analizarlos.
-        links:
-          - label: Repositorio
-            icon: fa-brands fa-github
-            url: https://github.com/Joshua-Lemus/PWF_Honduras_2026
-          - label: Video 1
-            icon: fa-brands fa-youtube
-            url: https://www.youtube.com/live/3AbZxQt_mu4
-          - label: Video 2
-            icon: fa-brands fa-youtube
-            url: https://www.youtube.com/live/V6SHaagRwo0
-
       - name: Alvaro Carbonero & Ana Rivera
         affiliation: Massachusetts Institute of Technology
         profiles:
@@ -280,6 +259,27 @@ sections:
           - label: Video
             icon: fa-brands fa-youtube
             url: https://www.youtube.com/live/BdEsfC93WpE?si=EFXQ1-9dpN90wUHd
+
+      - name: Joshua Raphael Lemus Castillo
+        speaker: Joshua Lemus
+        affiliation: Università degli studi di Modena e Reggio Emilia (UNIMORE)
+        profiles:
+          - title: LinkedIn
+            icon: fa-brands fa-linkedin
+            url: https://www.linkedin.com/in/joshua-lemus-7102732a1/
+        course: Introducción a la neurociencia
+        description: |
+          Introducción a la neurociencia: qué son las neuronas y cómo funcionan, los principales tipos de datos neurofisiológicos y médicos (como ECG y resonancia magnética) y modelos sencillos para describirlos y analizarlos.
+        links:
+          - label: Repositorio
+            icon: fa-brands fa-github
+            url: https://github.com/Joshua-Lemus/PWF_Honduras_2026
+          - label: Video 1
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/3AbZxQt_mu4
+          - label: Video 2
+            icon: fa-brands fa-youtube
+            url: https://www.youtube.com/live/V6SHaagRwo0
 
   - title: Seminarios avanzados
     people:
