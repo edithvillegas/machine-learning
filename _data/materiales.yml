@@ -258,7 +258,7 @@ sections:
           - title: SISSA
             icon: fa-solid fa-globe
             url: https://idman.web-services.sissa.it/personDetails/19647
-        course: The BBP transition
+        course: La transición BBP
         description: |
           La transición de Baik–Ben Arous–Péché (BBP) es una transición de fase en la teoría de matrices aleatorias. Describe en qué momento una "señal" de bajo rango (_spike_) añadida a una matriz grande con ruido se vuelve lo suficientemente intensa como para que un valor propio atípico se separe del grueso del espectro (_bulk_) y su vector propio se alinee con la señal verdadera.
 
