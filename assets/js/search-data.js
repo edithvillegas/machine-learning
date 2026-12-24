@@ -23,12 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/programa/";
           },
-        },{id: "nav-ubicación",
-          title: "Ubicación",
-          description: "",
+        },{id: "nav-fotos",
+          title: "Fotos",
+          description: "Fotos de la escuela.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/ubicacion/";
+            window.location.href = "/fotos/";
           },
         },{
         id: 'social-cv',
